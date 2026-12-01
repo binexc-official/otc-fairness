@@ -1,0 +1,13 @@
+{
+  "version": "secure-v4",
+  "month": "2027-01",
+  "commitments": [
+    {
+      "version": "secure-v4",
+      "date": "2027-01-01",
+      "commitment": "550f8d8294daccd17c8c8c811c8c1a163043d3761cc7936a5e480800e462527c",
+      "generatorSha256": "982a140a19cbe47bb2e1db85f288f8dfe82977fb16ddc600496471de34bb30da",
+      "publishedAt": "2026-12-01T00:00:02.010Z"
+    }
+  ]
+}
