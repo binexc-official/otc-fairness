@@ -1,24 +1,5 @@
 # binexc OTC fairness — verify every OTC price yourself
 
-**[binexc.com](https://binexc.com)** · **[Verify tool](https://binexc.com/fairness)** · **[Security & Trust](https://binexc.com/security)** · **[Contact](https://binexc.com/contact)**
-
-## About binexc
-
-[binexc](https://binexc.com) is a short-term digital options trading platform with 15 Live forex markets and 57 OTC markets, a free demo balance and crypto deposits from $10. It is operated by **binexc LLC** (New Mexico, USA, Record No. 0008143578).
-
-This repository is binexc's public proof for its OTC markets: every OTC price is fixed in advance, sealed before the day begins and can be recomputed by anyone. Most platforms ask you to trust their OTC prices; binexc lets you check them.
-
-> Risk warning: digital options trading is high risk and each trade can lose the full amount placed. Fair, verifiable prices do not remove market risk.
-
-## Quick answers
-
-- **Can binexc change an OTC price after I open a trade?** No. Each day's prices are sealed by a commitment published before the day begins; a changed price would not match it.
-- **Do my trade size or direction affect OTC prices?** No. No user, trade, amount, direction, order or balance is an input to the price formula.
-- **How do I check a trade?** Enter its 12-digit Trade ID in the Verify tool at https://binexc.com/fairness, or run `verify/verify.mjs` from this repository.
-- **Who can verify?** Anyone. Verification runs in your browser or with Node.js, not on binexc servers.
-
-## The guarantee
-
 **binexc does not control OTC prices — 100%.** OTC markets run on their own like a live market. Every OTC price comes from a fixed public formula and a daily key whose fingerprint is **published before the day begins** (normally about 30 days ahead). No user, trade, amount, direction, order or balance is ever an input, so prices cannot react to anyone's trade. Once a day is sealed, any change to its prices would no longer match the published proof. This repository lets anyone check that with mathematics.
 
 ## How it works
