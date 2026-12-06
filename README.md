@@ -25,7 +25,7 @@ This repository is binexc's public proof for its OTC markets: every OTC price is
 
 1. **A key for every UTC day.** Each day has its own 32-byte key: `dayKey = HMAC-SHA256(master, "binexc-otc-v4:" + YYYY-MM-DD)`.
 2. **Sealed before the day.** `SHA-256(dayKey)` (the *commitment*) is published here before the day begins — normally about 30 days early; each file records its exact `publishedAt` and has an OpenTimestamps receipt (`commitments/`, `timestamps/`). A commitment reveals nothing about the key, but a different key would never match it.
-3. **The day runs.** Prices come only from `generator/otc-v4-generator.mjs` with: the day key, the time, the market's fixed volatility, the day's start price (= the previous day's close) and the daily real-price alignment.
+3. **The day runs.** Prices come only from the publicly activated generator (`generator/otc-v4-generator.mjs`, or `generator/otc-v5-generator.mjs` from its announced UTC-midnight activation) with: the day key, the time, the market's fixed volatility, the day's start price (= the previous day's close) and the daily real-price alignment. `engines.json` records each new version's generator hash and activation before it begins; older daily files remain on their original generator.
 4. **Revealed after the day ends.** Once every trade of that day has settled (normally at 00:00 UTC), the day key and each market's start price are published (`reveals/`). Today's and future keys are never published.
 5. **Check it.** Recompute any candle or trade price with the published key and compare it with binexc.com. A single changed price would no longer match.
 
@@ -52,7 +52,8 @@ Or use the Verify tool at **https://binexc.com/fairness** — it computes in you
 | `commitments/days/YYYY-MM-DD.json` | one day's commitment (exact bytes timestamped in `timestamps/`) |
 | `reveals/YYYY-MM-DD.json` | the finished day's key, start prices, alignment and self-check |
 | `start.json` | when secure-v4 started |
-| `generator/` | the exact price generator binexc runs (same file on servers and in browsers) |
+| `engines.json` | immutable later-version generator hashes and UTC-midnight activations |
+| `generator/` | every exact public price generator (same files on servers and in browsers) |
 | `verify/` | the standalone verification script |
 | `timestamps/*.ots` | OpenTimestamps receipts (Bitcoin-anchored proof of when a file existed; upgrade with `ots upgrade`) |
 
