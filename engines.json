@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "version": "secure-v5",
+    "cutover": "2026-12-10T00:00:00.000Z",
+    "generatorSha256": "13207cb9fcd9d824aed39ee2e71fcd23973bb8c21ee05ec4e161a39f989e03ab",
+    "createdAt": "2026-12-09T17:42:24.693Z"
+  }
+]
