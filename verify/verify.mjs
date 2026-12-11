@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { buildCandle, commitmentOf, createDayTape as createV4DayTape, dateToMs, msToDate, roundPrice, DAY_MS } from '../generator/otc-v4-generator.mjs';
 import { createDayTape as createV5DayTape } from '../generator/otc-v5-generator.mjs';
+import { buildCandleForRule } from '../generator/otc-candle-v2.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = 'https://raw.githubusercontent.com/binexc-official/otc-fairness/main/';
@@ -91,7 +92,7 @@ if (symbol) {
     const width = TIMEFRAMES[tf] * 1000;
     if (!width) throw new Error('Unknown timeframe');
     const start = Math.floor(ts / width) * width;
-    const mine = buildCandle(symbol, m.precision, start, width, start + width, currentTape.price);
+    const mine = buildCandleForRule(buildCandle, symbol, m.precision, start, width, start + width, currentTape.price);
     console.log('COMPUTED', JSON.stringify(mine));
     try {
       const res = await fetch(`${SITE}/api/market/history?symbol=${symbol}&tf=${tf}&count=50&before=${start + width}`);
