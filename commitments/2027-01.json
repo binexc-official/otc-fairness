@@ -85,6 +85,13 @@
       "commitment": "f724fee5e3bc95faa3885c9122c83a46aef58a2f4b73b9398da2954727ca9820",
       "generatorSha256": "13207cb9fcd9d824aed39ee2e71fcd23973bb8c21ee05ec4e161a39f989e03ab",
       "publishedAt": "2026-12-12T00:00:01.846Z"
+    },
+    {
+      "version": "secure-v5",
+      "date": "2027-01-13",
+      "commitment": "8ccbdead60f9bac387e16ede8aa7329b1bf4226d57a34014cebd28d76f750837",
+      "generatorSha256": "13207cb9fcd9d824aed39ee2e71fcd23973bb8c21ee05ec4e161a39f989e03ab",
+      "publishedAt": "2026-12-13T00:00:01.460Z"
     }
   ]
 }
