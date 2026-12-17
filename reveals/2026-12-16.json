@@ -1,0 +1,425 @@
+{
+  "version": "secure-v5",
+  "date": "2026-12-16",
+  "dayKey": "a8393b97364ed063b6c147698783c9c4108baf1cd721360c9be2eb7e88a71d72",
+  "commitment": "aebe0930d5080b65b960bbf349a91153ec6858892534efc7f1014daf6bc6aa16",
+  "generatorSha256": "13207cb9fcd9d824aed39ee2e71fcd23973bb8c21ee05ec4e161a39f989e03ab",
+  "generatorCommit": null,
+  "markets": {
+    "V": {
+      "endLog": 0.007949155259642796,
+      "precision": 2,
+      "startPrice": 417.06,
+      "volatility": 0.28,
+      "referencePrice": 418.96
+    },
+    "BA": {
+      "endLog": 0.024699445633653113,
+      "precision": 2,
+      "startPrice": 151.72673522686875,
+      "volatility": 0.5,
+      "referencePrice": 150.52
+    },
+    "KO": {
+      "endLog": 0.01103743865849931,
+      "precision": 2,
+      "startPrice": 93.33,
+      "volatility": 0.22,
+      "referencePrice": 93.14
+    },
+    "MA": {
+      "endLog": 0.01755517120635555,
+      "precision": 2,
+      "startPrice": 639.88,
+      "volatility": 0.28,
+      "referencePrice": 642.64
+    },
+    "AMD": {
+      "endLog": 0.04879016416943205,
+      "precision": 2,
+      "startPrice": 415.79,
+      "volatility": 0.6,
+      "referencePrice": 454.45
+    },
+    "DIS": {
+      "endLog": -0.0068724561188359175,
+      "precision": 2,
+      "startPrice": 129.72,
+      "volatility": 0.4,
+      "referencePrice": 126.24
+    },
+    "JPM": {
+      "endLog": -0.0028270562552745594,
+      "precision": 2,
+      "startPrice": 290.41,
+      "volatility": 0.3,
+      "referencePrice": 292.01
+    },
+    "PFE": {
+      "endLog": -0.034924454315310854,
+      "precision": 2,
+      "startPrice": 26.59,
+      "volatility": 0.34,
+      "referencePrice": 25.5
+    },
+    "WMT": {
+      "endLog": -0.0001899869561854871,
+      "precision": 2,
+      "startPrice": 120.36,
+      "volatility": 0.26,
+      "referencePrice": 119.43
+    },
+    "AAPL": {
+      "endLog": 0.02397726831819433,
+      "precision": 2,
+      "startPrice": 327.68,
+      "volatility": 0.32,
+      "referencePrice": 326.57
+    },
+    "AMZN": {
+      "endLog": 0.019725171927180978,
+      "precision": 2,
+      "startPrice": 250.87,
+      "volatility": 0.38,
+      "referencePrice": 250.29
+    },
+    "BABA": {
+      "endLog": -0.046481588688121085,
+      "precision": 2,
+      "startPrice": 85.08706240381422,
+      "volatility": 0.52,
+      "referencePrice": 82.92
+    },
+    "INTC": {
+      "endLog": 0.04115451119560929,
+      "precision": 2,
+      "startPrice": 51.32,
+      "volatility": 0.44,
+      "referencePrice": 53.65
+    },
+    "META": {
+      "endLog": 0.032335530408382045,
+      "precision": 2,
+      "startPrice": 657.72,
+      "volatility": 0.45,
+      "referencePrice": 677.91
+    },
+    "MSFT": {
+      "endLog": -0.0075099754260271765,
+      "precision": 2,
+      "startPrice": 422.28,
+      "volatility": 0.32,
+      "referencePrice": 422.29
+    },
+    "NFLX": {
+      "endLog": 0.022088248101703352,
+      "precision": 2,
+      "startPrice": 58.57,
+      "volatility": 0.48,
+      "referencePrice": 59.6
+    },
+    "NVDA": {
+      "endLog": -0.02885353312443605,
+      "precision": 2,
+      "startPrice": 129.74276316362668,
+      "volatility": 0.65,
+      "referencePrice": 123.28
+    },
+    "TSLA": {
+      "endLog": 0.00983143902634683,
+      "precision": 2,
+      "startPrice": 366.18,
+      "volatility": 0.55,
+      "referencePrice": 363.56
+    },
+    "GOOGL": {
+      "endLog": 0.006344385931383692,
+      "precision": 2,
+      "startPrice": 262.57,
+      "volatility": 0.36,
+      "referencePrice": 266
+    },
+    "ADAUSD": {
+      "endLog": 0,
+      "precision": 4,
+      "startPrice": 0.4419496971236732,
+      "volatility": 0.85,
+      "referencePrice": null
+    },
+    "BCHUSD": {
+      "endLog": 0,
+      "precision": 2,
+      "startPrice": 263.07498068672055,
+      "volatility": 0.74,
+      "referencePrice": null
+    },
+    "BNBUSD": {
+      "endLog": 0,
+      "precision": 2,
+      "startPrice": 790.5106432350686,
+      "volatility": 0.72,
+      "referencePrice": null
+    },
+    "BTCUSD": {
+      "endLog": 0,
+      "precision": 2,
+      "startPrice": 57719.7837018672,
+      "volatility": 0.65,
+      "referencePrice": null
+    },
+    "DOTUSD": {
+      "endLog": 0,
+      "precision": 3,
+      "startPrice": 5.874487520589328,
+      "volatility": 0.86,
+      "referencePrice": null
+    },
+    "ETHUSD": {
+      "endLog": 0,
+      "precision": 2,
+      "startPrice": 2686.426578281158,
+      "volatility": 0.7,
+      "referencePrice": null
+    },
+    "LTCUSD": {
+      "endLog": 0,
+      "precision": 2,
+      "startPrice": 62.93077567916426,
+      "volatility": 0.68,
+      "referencePrice": null
+    },
+    "SOLUSD": {
+      "endLog": 0,
+      "precision": 2,
+      "startPrice": 136.34142706266334,
+      "volatility": 0.9,
+      "referencePrice": null
+    },
+    "TONUSD": {
+      "endLog": 0,
+      "precision": 3,
+      "startPrice": 4.548904590461314,
+      "volatility": 0.84,
+      "referencePrice": null
+    },
+    "TRXUSD": {
+      "endLog": 0,
+      "precision": 4,
+      "startPrice": 0.202159226031921,
+      "volatility": 0.7,
+      "referencePrice": null
+    },
+    "XRPUSD": {
+      "endLog": 0,
+      "precision": 4,
+      "startPrice": 0.8563477749200462,
+      "volatility": 0.8,
+      "referencePrice": null
+    },
+    "AVAXUSD": {
+      "endLog": 0,
+      "precision": 3,
+      "startPrice": 15.596697522547876,
+      "volatility": 0.92,
+      "referencePrice": null
+    },
+    "DOGEUSD": {
+      "endLog": 0,
+      "precision": 4,
+      "startPrice": 0.1494571677572014,
+      "volatility": 0.95,
+      "referencePrice": null
+    },
+    "LINKUSD": {
+      "endLog": 0,
+      "precision": 3,
+      "startPrice": 12.556416317231427,
+      "volatility": 0.88,
+      "referencePrice": null
+    },
+    "SHIBUSD": {
+      "endLog": 0,
+      "precision": 10,
+      "startPrice": 0.000010524458941208594,
+      "volatility": 0.98,
+      "referencePrice": null
+    },
+    "MATICUSD": {
+      "endLog": 0,
+      "precision": 4,
+      "startPrice": 0.43165736346705175,
+      "volatility": 0.9,
+      "referencePrice": null
+    },
+    "AUDCAD_OTC": {
+      "endLog": -0.002023238453190089,
+      "precision": 5,
+      "startPrice": 0.9321761587041436,
+      "volatility": 0.08,
+      "referencePrice": 0.9284249747809792
+    },
+    "AUDUSD_OTC": {
+      "endLog": 0.00464685600738572,
+      "precision": 5,
+      "startPrice": 0.6462737150139725,
+      "volatility": 0.095,
+      "referencePrice": 0.6437529250523533
+    },
+    "EURGBP_OTC": {
+      "endLog": 0.00006999433888868355,
+      "precision": 5,
+      "startPrice": 0.8362497822341804,
+      "volatility": 0.07,
+      "referencePrice": 0.8377187981990626
+    },
+    "EURJPY_OTC": {
+      "endLog": 0.009662505011542297,
+      "precision": 3,
+      "startPrice": 173.9535497441655,
+      "volatility": 0.088,
+      "referencePrice": 174.1091027794927
+    },
+    "EURUSD_OTC": {
+      "endLog": -0.0008316950897916759,
+      "precision": 5,
+      "startPrice": 1.0753867628492588,
+      "volatility": 0.085,
+      "referencePrice": 1.07557182776223
+    },
+    "GBPJPY_OTC": {
+      "endLog": 0.0037519497767988046,
+      "precision": 3,
+      "startPrice": 208.016257151565,
+      "volatility": 0.1,
+      "referencePrice": 207.83716821658348
+    },
+    "GBPUSD_OTC": {
+      "endLog": -0.0024443866191859423,
+      "precision": 5,
+      "startPrice": 1.2859635789395174,
+      "volatility": 0.09,
+      "referencePrice": 1.283929440373675
+    },
+    "NZDUSD_OTC": {
+      "endLog": 0.003524023771053828,
+      "precision": 5,
+      "startPrice": 0.5353238816548789,
+      "volatility": 0.092,
+      "referencePrice": 0.5358258523113919
+    },
+    "USDBDT_OTC": {
+      "endLog": 0.008820943906630121,
+      "precision": 3,
+      "startPrice": 124.77832800000002,
+      "volatility": 0.12,
+      "referencePrice": 125.033434
+    },
+    "USDBRL_OTC": {
+      "endLog": -0.002352267712229825,
+      "precision": 4,
+      "startPrice": 5.762772,
+      "volatility": 0.15,
+      "referencePrice": 5.780241
+    },
+    "USDCAD_OTC": {
+      "endLog": 0.001447514144967859,
+      "precision": 5,
+      "startPrice": 1.442386,
+      "volatility": 0.08,
+      "referencePrice": 1.442207
+    },
+    "USDCHF_OTC": {
+      "endLog": 0.0007307964196812519,
+      "precision": 5,
+      "startPrice": 0.8659659999999999,
+      "volatility": 0.078,
+      "referencePrice": 0.868046
+    },
+    "USDEGP_OTC": {
+      "endLog": -0.0017622609904685601,
+      "precision": 3,
+      "startPrice": 54.257702,
+      "volatility": 0.16,
+      "referencePrice": 54.243576
+    },
+    "USDIDR_OTC": {
+      "endLog": -0.011679881208810082,
+      "precision": 2,
+      "startPrice": 18434.148331,
+      "volatility": 0.12,
+      "referencePrice": 18432.534751
+    },
+    "USDINR_OTC": {
+      "endLog": 0.0019869340333754015,
+      "precision": 3,
+      "startPrice": 92.27299100000002,
+      "volatility": 0.11,
+      "referencePrice": 92.078227
+    },
+    "USDJPY_OTC": {
+      "endLog": -0.006866505534040985,
+      "precision": 3,
+      "startPrice": 161.75905799999998,
+      "volatility": 0.082,
+      "referencePrice": 161.875849
+    },
+    "USDMXN_OTC": {
+      "endLog": -0.014062053649254273,
+      "precision": 4,
+      "startPrice": 19.856593,
+      "volatility": 0.14,
+      "referencePrice": 19.874389
+    },
+    "USDNGN_OTC": {
+      "endLog": -0.002098244291922404,
+      "precision": 2,
+      "startPrice": 1387.192826,
+      "volatility": 0.17,
+      "referencePrice": 1386.723494
+    },
+    "USDPHP_OTC": {
+      "endLog": -0.0033952127326478203,
+      "precision": 3,
+      "startPrice": 64.155525,
+      "volatility": 0.12,
+      "referencePrice": 64.000918
+    },
+    "USDPKR_OTC": {
+      "endLog": -0.005910391405160433,
+      "precision": 3,
+      "startPrice": 276.799164,
+      "volatility": 0.13,
+      "referencePrice": 276.841427
+    },
+    "USDTRY_OTC": {
+      "endLog": -0.0015793661989404986,
+      "precision": 4,
+      "startPrice": 51.238054,
+      "volatility": 0.16,
+      "referencePrice": 51.273343
+    },
+    "USDZAR_OTC": {
+      "endLog": -0.020473280410171855,
+      "precision": 4,
+      "startPrice": 17.611786,
+      "volatility": 0.15,
+      "referencePrice": 17.621882
+    }
+  },
+  "checks": {
+    "json": true,
+    "candles": [
+      "GBPUSD_OTC:15m:2026-12-16T07:00:00.000Z",
+      "USDBDT_OTC:15m:2026-12-16T16:00:00.000Z",
+      "USDCHF_OTC:1h:2026-12-16T17:00:00.000Z",
+      "INTC:2h:2026-12-16T18:00:00.000Z",
+      "MSFT:4h:2026-12-16T00:00:00.000Z",
+      "NZDUSD_OTC:4h:2026-12-16T20:00:00.000Z",
+      "AAPL:5m:2026-12-16T05:05:00.000Z",
+      "USDEGP_OTC:30m:2026-12-16T07:00:00.000Z"
+    ],
+    "commitment": true,
+    "chainMarkets": 57
+  },
+  "revealedAt": "2026-12-17T00:05:03.777Z"
+}
