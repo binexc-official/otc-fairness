@@ -162,6 +162,13 @@
       "commitment": "62ad19a044971ea76fe9b0151c7466c1de2fcb7efc7d3dd4baf2eb20b3464ada",
       "generatorSha256": "13207cb9fcd9d824aed39ee2e71fcd23973bb8c21ee05ec4e161a39f989e03ab",
       "publishedAt": "2026-12-23T00:00:00.521Z"
+    },
+    {
+      "version": "secure-v5",
+      "date": "2027-01-24",
+      "commitment": "c4d4e35f5cdc63eb7d9c2fc5bb04681787fcfeb0ed10a806269ca2bc845f7736",
+      "generatorSha256": "13207cb9fcd9d824aed39ee2e71fcd23973bb8c21ee05ec4e161a39f989e03ab",
+      "publishedAt": "2026-12-24T00:00:02.039Z"
     }
   ]
 }
